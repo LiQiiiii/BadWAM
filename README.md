@@ -237,7 +237,7 @@ Please cite the corresponding upstream projects when using this code.
   li2026badwam,
   title={BadWAM: When World-Action Models Dream Right but Act Wrong},
   author={Li, Qi and Yang, Xingyi and Wang, Xinchao},
-  booktitle={The Fourteenth International Conference on Learning Representations},
+  booktitle={The Fifteenth International Conference on Learning Representations},
   year={2027},
   url={https://openreview.net/forum?id=fCPdxfZtDn}
 }
