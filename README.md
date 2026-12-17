@@ -233,10 +233,12 @@ Please cite the corresponding upstream projects when using this code.
 
 ## Citation
 ```bibtex
-@article{li2026badwam,
+@inproceedings{
+  li2026badwam,
   title={BadWAM: When World-Action Models Dream Right but Act Wrong},
   author={Li, Qi and Yang, Xingyi and Wang, Xinchao},
-  journal={arXiv preprint arXiv:2607.15207},
-  year={2026}
+  booktitle={The Fourteenth International Conference on Learning Representations},
+  year={2027},
+  url={https://openreview.net/forum?id=fCPdxfZtDn}
 }
 ```
